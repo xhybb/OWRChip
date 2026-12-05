@@ -9,7 +9,7 @@ on:
   #   types: started
 
 env:
-  REPO_URL: https://github.com/xhybb/immortal
+  REPO_URL: https://github.com/xuanranran/immortalwrt
   USER_NAME: xuanranran
   REPO_BRANCH: master
   CONFIG_FILE: configs/immortalwrt/immortalwrt.config
