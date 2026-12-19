@@ -90,8 +90,6 @@ jobs:
         echo "::group::Executing package hook scripts"
         find ../scripts -type f -name "*.sh" -exec chmod +x {} +
         ../scripts/immortalwrt/hook-package.sh
-        echo "::hook-base::"
-        ../scripts/immortalwrt/hook-base.sh
         echo "::endgroup::"
         ../scripts/immortalwrt/hook-feeds.sh
 
